@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cuba-electronica.github.io/sitemap.xml
